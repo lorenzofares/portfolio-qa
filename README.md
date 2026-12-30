@@ -1,16 +1,58 @@
-# React + Vite
+# Portfolio QA · Lorenzo Fares
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfolio personal de QA Manual Trainee / Junior, presentado como una ejecución de pruebas.
 
-Currently, two official plugins are available:
+**Ver online:** https://portfolio-qa-lorenzo-fares.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Qué vas a encontrar
 
-## React Compiler
+- **Reporte de perfil** con formato de caso de prueba.
+- **NomadNook:** casos de prueba destacados, un defecto reportado, matriz y evidencia en Postman.
+- **Hermanos Jota:** colección de Postman con pruebas de API y un plan de testing pendiente de ejecución.
+- **Stack y proceso de trabajo**, trayectoria y contacto.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Características
 
-## Expanding the ESLint configuration
+- Diseño mobile first.
+- Modo claro y oscuro, con la preferencia guardada en el navegador.
+- Enlace para saltar al contenido, foco visible y pausa para la franja animada.
+- Respeta la preferencia de movimiento reducido.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologías
+
+React, Vite y Tailwind CSS. Desplegado en Vercel.
+
+## Cómo correrlo
+
+Requiere Node.js 20.19+ o 22.12+.
+
+```bash
+git clone https://github.com/lorenzofares/portfolio-qa.git
+cd portfolio-qa
+npm install
+npm run dev
+```
+
+Otros comandos:
+
+```bash
+npm run build     # genera la versión de producción
+npm run preview   # sirve esa versión localmente
+```
+
+## Estructura
+
+```text
+public/assets/   CV, logo, imagen para compartir y colección de Postman
+src/
+├─ assets/       capturas, evidencia e íconos
+├─ components/   layout, secciones, proyectos y piezas reutilizables
+├─ data/         textos y contenido
+└─ hooks/        sección activa y avance del scroll
+```
+
+## Contacto
+
+- Email: lolofaresestudio@gmail.com
+- LinkedIn: https://linkedin.com/in/lorenzofares
+- GitHub: https://github.com/lorenzofaresgit
