@@ -5,7 +5,7 @@ import Marquee from './components/sections/Marquee'
 import About from './components/sections/About'
 import Projects from './components/sections/Projects'
 import Stack from './components/sections/Stack'
-import Timeline from './components/sections/TimeLine'
+import Timeline from './components/sections/Timeline'
 import Contact from './components/sections/Contact'
 
 export default function App() {
