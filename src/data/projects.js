@@ -34,9 +34,9 @@ export const hermanosJotaProject = {
   name: 'Hermanos Jota',
   text: 'E-commerce MERN. Fui PM del equipo de 5, trabajé en front y back, y armé pruebas de API en Postman con apoyo de IA.',
   facts: [
-    ['Requests de API', '25'],
-    ['Pruebas automáticas', '55'],
-  ],
+  ['Requests de API', '29'],
+  ['Pruebas automáticas', '63'],
+],
   tags: ['React', 'Node.js', 'MongoDB', 'Trello', 'Postman'],
   links: [
     { label: 'Demo', href: 'https://hermanos-jota-ctrl-c.vercel.app' },
