@@ -1,0 +1,56 @@
+const caso = (id, title, date, suite, description, precondition, steps) => ({
+  id,
+  title,
+  status: 'Reviewed',
+  meta: [
+    ['Fecha de creación', date],
+    ['Diseñado por', 'Lorenzo Fares'],
+    ['Tipo de suite', suite],
+    ['Estado de diseño', 'Reviewed'],
+  ],
+  description,
+  precondition,
+  steps,
+})
+
+export const testCases = [
+  caso('SP2-CP10-V2', 'Registrar usuario con datos inválidos', '07/03/2025', 'Automatizada',
+    'Caso negativo con Selenium: creación de cuenta de cliente con datos inválidos.',
+    'Estar en la sección “Crear Cuenta”.',
+    [
+      ['Ingresar un nombre de 3 letras', 'Nos muestra la alerta de nombre con formato incorrecto'],
+      ['Ingresar números en el apellido', 'Nos muestra “El apellido solo puede contener letras.”'],
+      ['Ingresar un email sin @', 'Nos muestra “El correo electrónico no es válido.”'],
+      ['Ingresar una contraseña de menos de 8 caracteres', 'Nos muestra “La contraseña debe tener al menos 8 caracteres.”'],
+      ['Presionar “Crear cuenta”', 'No nos deja crear la cuenta y las alertas quedan visibles'],
+    ]),
+  caso('SP3-CP1', 'Eliminar producto', '20/03/2025', 'Automatizada',
+    'Como administrador, quiero eliminar un producto para mantener la lista actualizada.',
+    'Estar en “Gestión de Cabañas” del panel de administración.',
+    [
+      ['Ir a la cabaña a eliminar', 'Nos muestra el ID, nombre y categorías de la cabaña'],
+      ['Presionar el ícono de basura', 'Nos pregunta si queremos eliminar la cabaña antes de borrarla'],
+      ['Presionar “Eliminar”', 'Nos avisa que la cabaña fue eliminada correctamente'],
+      ['Buscar la cabaña en la lista', 'La cabaña ya no aparece en la lista'],
+    ]),
+  caso('SP4-CP2', 'Marcar como favorito', '31/03/2025', 'Funcional',
+    'Como usuario autenticado, quiero marcar productos como favoritos para acceder a ellos después.',
+    'Sesión iniciada y en el Home.',
+    [
+      ['Presionar el corazón en la card', 'El corazón queda marcado y nos avisa que se agregó a favoritos'],
+      ['Presionarlo otra vez', 'Se desmarca y nos avisa que se eliminó de favoritos'],
+      ['Abrir el detalle desde la imagen', 'Nos dirige al detalle de esa cabaña'],
+      ['Presionar el corazón en el detalle', 'Queda marcado y nos avisa que se agregó a favoritos'],
+      ['Presionarlo otra vez', 'Se desmarca y nos avisa que se eliminó de favoritos'],
+    ]),
+  caso('SP4-CP4', 'Realizar búsqueda', '31/03/2025', 'Funcional',
+    'Como usuario, quiero buscar productos para encontrar los que mejor se adapten.',
+    'Estar en el Home.',
+    [
+      ['Hacer clic en el buscador', 'Nos muestra 5 sugerencias predeterminadas'],
+      ['Escribir “Departamento”', 'Nos muestra solo cabañas con “Departamento” en nombre o descripción, y la cantidad'],
+      ['Elegir fechas de entrada y salida', 'Las fechas de entrada y salida quedan marcadas'],
+      ['Presionar la lupa', 'Nos muestra solo departamentos disponibles en esas fechas'],
+      ['Presionar la cruz del buscador', 'Se borra la palabra y nos muestra todos los alojamientos disponibles en esas fechas'],
+    ]),
+]

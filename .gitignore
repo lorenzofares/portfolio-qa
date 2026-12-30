@@ -1,0 +1,32 @@
+# Dependencias y compilados
+node_modules/
+dist/
+dist-ssr/
+
+# Variables de entorno y archivos locales
+.env
+.env.*
+*.local
+.vercel/
+
+# Material de referencia (contiene el CV con teléfono)
+referencia/
+extraer.mjs
+*.dc.html
+*.zip
+
+# Registros
+logs/
+*.log
+
+# Editor y sistema
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

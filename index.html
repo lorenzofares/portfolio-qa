@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/assets/logo-lf.svg" className="h-10 w-12 rounded-id bg-[#f6f0e7] p-1"/>
+    <title>Lorenzo Fares - QA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+    <script>
+  let theme
+  try { theme = localStorage.getItem('theme') } catch {}
+  document.documentElement.dataset.theme =
+    theme || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
