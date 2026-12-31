@@ -1,11 +1,13 @@
+import { useLang } from '../../i18n/context'
 import SuiteHeading from '../ui/SuiteHeading'
 import { contacts } from '../../data/contact'
 
 export default function Contact() {
+  const { t } = useLang()
   return (
     <footer id="contacto" className="on-dark bg-noche px-5 py-16 text-crema lg:py-24">
       <div className="mx-auto flex max-w-[760px] flex-col gap-4">
-        <SuiteHeading name="Contacto" />
+        <SuiteHeading name={t('Contacto')} />
 
         <div className="on-light border-2 border-crema bg-white text-noche">
           <div className="flex justify-between gap-3 bg-linea px-4 py-2 font-mono text-xs text-white">
@@ -14,9 +16,9 @@ export default function Contact() {
           </div>
 
           <div className="p-4 sm:p-8">
-            <h2 className="font-sans text-contact">Hablemos.</h2>
+            <h2 className="font-sans text-contact">{t('Hablemos.')}</h2>
             <p className="mt-3 mb-6">
-              Si querés contarme sobre un puesto o un proyecto, contactame por cualquiera de estos medios.
+              {t('Si querés contarme sobre un puesto o un proyecto, contactame por cualquiera de estos medios.')}
             </p>
 
             <ul className="font-mono text-sm">

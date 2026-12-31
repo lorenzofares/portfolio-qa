@@ -15,7 +15,7 @@ Portfolio personal de QA Manual Trainee / Junior, presentado como una ejecución
 
 - Diseño mobile first.
 - Modo claro y oscuro, con la preferencia guardada en el navegador.
-- Enlace para saltar al contenido, foco visible y pausa para la franja animada.
+- Enlace para saltar al contenido, foco visible y la franja se pausa al pasar el mouse.
 - Respeta la preferencia de movimiento reducido.
 
 ## Tecnologías

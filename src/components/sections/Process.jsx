@@ -1,13 +1,15 @@
+import { useLang } from '../../i18n/context'
 import { Fragment, useState } from 'react'
 import { steps } from '../../data/process'
 
 export default function Process() {
+  const { t } = useLang()
   const [current, setCurrent] = useState(0)
   const { what, output, tools } = steps[current]
 
   return (
     <>
-      <h3 className="mt-4 font-mono text-sm font-normal">pipeline · mi proceso</h3>
+      <h3 className="mt-4 font-mono text-sm font-normal">{t('pipeline · mi proceso')}</h3>
 
       <div className="flex flex-col gap-2 lg:flex-row lg:items-center">
         {steps.map(({ name }, i) => (
@@ -21,16 +23,16 @@ export default function Process() {
                 current === i ? 'border-pass bg-pass font-semibold text-noche' : 'border-linea hover:bg-panel'
               }`}
             >
-              {i + 1}. {name}
+              {i + 1}. {t(name)}
             </button>
           </Fragment>
         ))}
       </div>
 
       <div role="status" className="grid gap-5 border-l-4 border-pass bg-panel p-5 md:grid-cols-3">
-        <p><small className="block font-mono text-pass">qué hago</small>{what}</p>
-        <p><small className="block font-mono text-pass">entregable</small><b>{output}</b></p>
-        <p><small className="block font-mono text-pass">herramientas y técnicas</small>{tools}</p>
+        <p><small className="block font-mono text-pass">{t('qué hago')}</small>{t(what)}</p>
+        <p><small className="block font-mono text-pass">{t('entregable')}</small><b>{t(output)}</b></p>
+        <p><small className="block font-mono text-pass">{t('herramientas y técnicas')}</small>{t(tools)}</p>
       </div>
     </>
   )

@@ -32,8 +32,10 @@
   --font-display: "Fraunces", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;
   --font-mono: ui-monospace, monospace;
+  --font-name: "JetBrains Mono", ui-monospace, monospace;
 
   --text-hero: clamp(40px, 6vw, 64px);
+  --text-name: clamp(28px, 10vw, 56px);
   --text-contact: clamp(48px, 7vw, 84px);
   --text-title: 40px;
   --text-project: 32px;
@@ -63,7 +65,7 @@
   h1, h2, h3 { @apply font-display font-semibold leading-[1.15]; }
   section, footer { scroll-margin-top: 70px; }
   @media (width >= 40rem) {
-    section, footer { scroll-margin-top: 64px; }
+    section, footer { scroll-margin-top: 78px; }
   }
   :focus-visible { outline: 3px solid var(--color-salvia-oscura); outline-offset: 3px; }
   .on-dark :focus-visible { outline-color: var(--color-arena); }

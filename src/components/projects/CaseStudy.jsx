@@ -1,3 +1,4 @@
+import { useLang } from '../../i18n/context'
 import { useState } from 'react'
 import TestCaseCard from './TestCaseCard'
 import BugReportCard from './BugReportCard'
@@ -16,6 +17,7 @@ const context = [
 ]
 
 export default function CaseStudy() {
+  const { t } = useLang()
   const [tab, setTab] = useState(0)
 
   return (
@@ -23,8 +25,8 @@ export default function CaseStudy() {
       <div className="grid gap-4 sm:grid-cols-3">
         {context.map(([label, text]) => (
           <p key={label}>
-            <small className="block font-mono text-pass">{label}</small>
-            {text}
+            <small className="block font-mono text-pass">{t(label)}</small>
+            {t(text)}
           </p>
         ))}
       </div>
@@ -40,7 +42,7 @@ export default function CaseStudy() {
               tab === i ? 'bg-pass text-noche' : 'text-crema'
             }`}
           >
-            {label}
+            {t(label)}
           </button>
         ))}
       </div>
@@ -60,15 +62,15 @@ export default function CaseStudy() {
       )}
 
       {tab === 2 && (
-        <a href={matriz} target="_blank" rel="noopener noreferrer" aria-label="Abrir la matriz en tamaño completo">
-          <img src={matriz} alt="Casos diseñados en el sprint 3" className="w-full rounded-id" />
+        <a href={matriz} target="_blank" rel="noopener noreferrer" aria-label={t('Abrir la matriz en tamaño completo')}>
+          <img src={matriz} alt={t('Casos diseñados en el sprint 3')} className="w-full rounded-id" />
         </a>
       )}
 
       {tab === 3 && (
         <div className="grid items-start justify-center gap-4 sm:grid-cols-[repeat(2,minmax(0,420px))]">
-          <img src={postman1} alt="Colección Postman: usuario y reseña" className="w-full rounded-id" />
-          <img src={postman2} alt="Colección Postman: imagen, disponibilidad y categoría" className="w-full rounded-id" />
+          <img src={postman1} alt={t('Colección Postman: usuario y reseña')} className="w-full rounded-id" />
+          <img src={postman2} alt={t('Colección Postman: imagen, disponibilidad y categoría')} className="w-full rounded-id" />
         </div>
       )}
     </div>

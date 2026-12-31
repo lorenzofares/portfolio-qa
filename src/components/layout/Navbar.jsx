@@ -1,10 +1,13 @@
+import { useLang } from '../../i18n/context'
 import { useState } from 'react'
 import ThemeToggle from './ThemeToggle'
+import LanguageToggle from './LanguageToggle'
 import { navLinks, sectionIds } from '../../data/navigation'
 import { useActiveSection } from '../../hooks/useActiveSection'
 import { useScrollProgress } from '../../hooks/useScrollProgress'
 
 export default function Navbar() {
+  const { t } = useLang()
   const [open, setOpen] = useState(false)
   const section = useActiveSection(sectionIds)
   const { progress } = useScrollProgress()
@@ -15,7 +18,7 @@ export default function Navbar() {
       onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}
       className="on-dark sticky top-0 z-20 flex items-center gap-2 border-b border-linea bg-noche px-4 py-3 text-crema sm:px-8"
     >
-      <a href="#inicio" aria-label="Lorenzo Fares, volver al inicio" onClick={() => setOpen(false)} className="mr-auto">
+      <a href="#inicio" aria-label={t('Lorenzo Fares, volver al inicio')} onClick={() => setOpen(false)} className="mr-auto">
         <img src="/assets/logo-lf.svg" alt="" className="h-10 w-12 rounded-id bg-[#f6f0e7] p-1" />
       </a>
 
@@ -35,11 +38,12 @@ export default function Navbar() {
               active === id ? 'bg-pass text-noche' : 'hover:bg-linea'
             }`}
           >
-            {label}
+            {t(label)}
           </a>
         ))}
       </div>
 
+      <LanguageToggle />
       <ThemeToggle />
 
       <button
@@ -49,7 +53,7 @@ export default function Navbar() {
         aria-controls="menu"
         className="min-h-11 cursor-pointer rounded-pill bg-panel px-4 text-sm font-semibold sm:hidden"
       >
-        {open ? 'Cerrar ✕' : 'Menú ☰'}
+        {open ? t('Cerrar ✕') : t('Menú ☰')}
       </button>
 
       <span

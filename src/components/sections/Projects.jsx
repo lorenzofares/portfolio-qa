@@ -1,3 +1,4 @@
+import { useLang } from '../../i18n/context'
 import { useState } from 'react'
 import SuiteHeading from '../ui/SuiteHeading'
 import Button from '../ui/Button'
@@ -9,16 +10,17 @@ import { nomadNook, hermanosJotaProject } from '../../data/projects'
 import ApiTests from '../projects/ApiTests'
 
 export default function Projects() {
+  const { t } = useLang()
   const [open, setOpen] = useState(false)
 
   return (
     <section id="proyectos" className="on-light bg-crema px-5 py-16 lg:py-24">
       <div className="mx-auto flex max-w-[1080px] flex-col gap-8">
         <div>
-          <SuiteHeading name="Proyectos" className="text-salvia-oscura" />
-          <h2 className="my-2 font-sans text-3xl sm:text-title">Proyectos</h2>
+          <SuiteHeading name={t('Proyectos')} className="text-salvia-oscura" />
+          <h2 className="my-2 font-sans text-3xl sm:text-title">{t('Proyectos')}</h2>
           <p className="text-muted">
-            Dos casos: en uno mi foco fue probar; en el otro, gestionar y construir.
+            {t('Dos casos: en uno mi foco fue probar; en el otro, gestionar y construir.')}
           </p>
         </div>
 
@@ -32,7 +34,7 @@ export default function Projects() {
               aria-expanded={open}
               aria-controls="casos"
             >
-              {open ? 'Ocultar evidencia ↑' : 'Ver casos y evidencia ↓'}
+              {t(open ? 'Ocultar evidencia ↑' : 'Ver casos y evidencia ↓')}
             </Button>
           </ProjectInfo>
         </Ticket>
@@ -48,7 +50,7 @@ export default function Projects() {
 
           <img
             src={hermanosJotaProject.image}
-            alt="Página de inicio de Hermanos Jota"
+            alt={t('Página de inicio de Hermanos Jota')}
             className="aspect-16/10 w-full border-2 border-noche object-cover object-top"
           />
         </Ticket>
