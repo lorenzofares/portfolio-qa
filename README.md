@@ -55,4 +55,4 @@ src/
 
 - Email: lolofaresestudio@gmail.com
 - LinkedIn: https://linkedin.com/in/lorenzofares
-- GitHub: https://github.com/lorenzofaresgit
+- GitHub: https://github.com/lorenzofares
